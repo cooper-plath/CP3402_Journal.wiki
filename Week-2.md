@@ -11,4 +11,5 @@ https://www.siteground.com/kb/upload-website-files/
 ## Content Insights:
 I had to revise some aspects of HTML coding with uploading created images to the thumbnails which only took 10mins after some research.
 
-## Career/Employability/Learning Insights: This week's prac was straightforward and without the help of Bootstrap, it would've taken a fair amount of time designing and creating the web site from scratch
+## Career/Employability/Learning Insights: 
+This week's prac was straightforward and without the help of Bootstrap, it would've taken a fair amount of time designing and creating the web site from scratch

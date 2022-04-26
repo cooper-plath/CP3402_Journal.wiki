@@ -4,7 +4,7 @@ Demonstrate a dynamic website using a CMS on a localhost. Displaying a number of
 ## Resources/Links:
 
 
-##Estimated Hours:
+## Estimated Hours:
 5 hours
 
 ## Content Insights:
